@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>⚲ Visiora</title>
+    <link rel="stylesheet" href="./css/Gallery.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">⚲ Visiora</div>
+
+        <ul class="nav-links">
+          <li><a href="./index.html">Home</a></li>
+          <li ><a href="./collection.html">COLLECTIONS</a></li>
+          <li class="active"><a href="./Gallery.html">Gallery</a></li>
+        </ul>
+        <button class="explore-btn">Explore</button>
+      </nav>
+    </header>
+    <!-- HERO -->
+
+    <header class="hero">
+      <h1>Creative Image Gallery</h1>
+
+      <p>Explore thousands of beautiful photos</p>
+
+      <div class="search-box">
+        <input type="text" id="search" placeholder="Search images..." />
+      </div>
+    </header>
+
+    <!-- FILTER -->
+
+    <section class="filters">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="nature">Nature</button>
+      <button data-filter="city">City</button>
+      <button data-filter="people">People</button>
+    </section>
+
+    <!-- GALLERY -->
+
+    <section class="gallery" id="gallery">
+      <div class="card nature">
+        <img
+          src="https://i.pinimg.com/736x/4b/5d/8b/4b5d8bee87016667e5302738eea1d431.jpg"
+        />
+      </div>
+
+      <div class="card city">
+        <img
+          src="https://i.pinimg.com/1200x/e4/1f/f3/e41ff39271b37b9af2ba2e7d60a63246.jpg"
+        />
+      </div>
+
+      <div class="card people">
+        <img
+          src="https://i.pinimg.com/1200x/bf/ca/56/bfca568c54e23099a3cef3229d92392d.jpg"
+        />
+      </div>
+
+      <div class="card nature">
+        <img
+          src="https://i.pinimg.com/736x/9f/46/0a/9f460a98943633a28188b5adc9af71e8.jpg"
+        />
+      </div>
+
+      <div class="card city">
+        <img
+          src="https://i.pinimg.com/1200x/27/f5/78/27f578358a0c8c3e4a5c98a8884487f3.jpg"
+        />
+      </div>
+
+      <div class="card people">
+        <img
+          src="https://i.pinimg.com/736x/96/ad/ab/96adab79028e06c451ab9a742c6b887b.jpg"
+        />
+      </div>
+
+      <div class="card nature">
+        <img
+          src="https://i.pinimg.com/1200x/a5/8f/eb/a58feb55dcb0b1277f91c1901c8e7ec7.jpg"
+        />
+      </div>
+
+      <div class="card city">
+        <img
+          src="https://i.pinimg.com/1200x/9f/d6/46/9fd646e05df29178a37c9676b508fb80.jpg"
+        />
+      </div>
+
+      <div class="card people">
+        <img
+          src="https://i.pinimg.com/1200x/da/15/97/da1597c9f8245217147ffc22fddd05b8.jpg"
+        />
+      </div>
+    </section>
+
+    <!-- LIGHTBOX -->
+
+    <div class="lightbox" id="lightbox">
+      <span id="close">&times;</span>
+
+      <img id="lightbox-img" />
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-col">
+          <h2>ozeum</h2>
+          <p>Art & History Museum</p>
+          <p>12 Nostrand Ave Brooklyn, NY 11205</p>
+          <p>+1 (800) 123 45 45</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Links</h3>
+          <p>Home</p>
+          <p>Exhibitions</p>
+          <p>Collections</p>
+          <p>Events</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Information</h3>
+          <p>About</p>
+          <p>Contact</p>
+          <p>Blog</p>
+          <p>Shop</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Social</h3>
+          <p>Twitter</p>
+          <p>Instagram</p>
+          <p>Facebook</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/Gallery.js"></script>
+  </body>
+</html>

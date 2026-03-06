@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>⚲ Visiora</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- navbar -->
+      <nav class="navbar">
+        <div class="logo">⚲ Visiora</div>
+        <ul class="nav-links">
+          <li class="active"><a href="#">Home</a></li>
+          <li><a href="./collection.html">COLLECTIONS</a></li>
+          <li><a href="./Gallery.html">Gallery</a></li>
+        </ul>
+        <div class="explore-btn"><a href="#collection">Explore</a></div>
+      </nav>
+      <section class="hero">
+        <div>
+          <h1>
+            The Art of Human Expression, Uncover
+            <span class="italic">The Stories</span> Behind the Art
+          </h1>
+
+          <p>
+            Discover new favorites among our diverse exhibitions. Uncover the
+            stories and inspirations behind the art.
+          </p>
+
+          <div class="hero-btn"><a href="#collection">Explore</a></div>
+        </div>
+      </section>
+
+      <section class="gallery1">
+        <img
+          src="https://i.pinimg.com/1200x/ef/28/06/ef2806682aaf679c259127f6fcce93e9.jpg"
+        />
+        <img
+          src="https://i.pinimg.com/1200x/34/8d/eb/348deb4552d0ddec0aa9e0897a605414.jpg"
+        />
+        <img
+          src="https://i.pinimg.com/736x/4b/f6/e3/4bf6e31b402f8724f9900e58c5d94451.jpg"
+        />
+        <img
+          src="https://i.pinimg.com/736x/6f/1e/a8/6f1ea82632a3be96a8e87782daeaa94b.jpg"
+        />
+      </section>
+      <!-- section 4 -->
+      <section class="collection" id="collection">
+        <div class="gallery-container">
+          <h2 class="title">Photography <span class="italic">on sale</span></h2>
+          <div class="filters">
+            <button data-filter="all">All</button>
+            <button data-filter="painting">Painting</button>
+            <button data-filter="sculpture">Sculpture</button>
+            <button data-filter="photography">Photography</button>
+            <button data-filter="digital">Digital Art</button>
+            <button data-filter="abstract">Abstract</button>
+          </div>
+          <div id="gallery" class="gallery"></div>
+          <div id="pagination" class="pagination"></div>
+          <div class="lightbox" id="lightbox">
+            <span id="close">×</span>
+            <button id="prev">⬅</button>
+            <img id="lightbox-img" />
+            <button id="next">➡</button>
+          </div>
+        </div>
+      </section>
+      <!-- section 3 -->
+      <section class="vision-section">
+        <div class="vision-container">
+          <div class="vision-text">
+            <p class="sub-title">ABOUT</p>
+            <h2 class="main-title">
+           THE  <span class="italic"> VISION BEHIND </span><br />
+              THE ART
+            </h2>
+            <p class="description">
+              I'm <strong>[Your Name]</strong>, an artist fueled by creativity
+              and a love for storytelling.
+            </p>
+            <p class="description">
+              I specialize in traditional art, drawing inspiration from the blue
+              hues from coast.
+            </p>
+            <p class="description">
+              My work reflects a journey of exploration, blending emotion,
+              technique, and vision. Dive into my world and discover the
+              inspiration behind every brushstroke.
+            </p>
+            <a href="#" class="btn-work">My Work</a>
+          </div>
+          <div class="vision-video">
+            <video
+              src="./media/From KlickPin CF Pin by Ольга Попова on Фоновые рисунки _ Blue galaxy wallpaper Galaxy hd Galaxy pictures.mp4"
+              loop
+              muted
+              autoplay
+            ></video>
+          </div>
+        </div>
+      </section>
+      <!-- section4 -->
+      <section class="art-history">
+        <div class="history-container">
+          <div class="history-header">
+            <h2 class="history-title">Art <span class="italic">History</span></h2>
+            <p class="history-intro">
+              Discover the rich journey of art through centuries, from ancient
+              cave paintings to modern masterpieces. Explore the evolution of
+              styles, techniques, and the artists who shaped history.
+            </p>
+          </div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-date">Prehistoric (30,000–3,000 BCE)</div>
+              <div class="timeline-content">
+                <p>
+                  Early humans expressed themselves through cave paintings and
+                  carvings, capturing their daily life and spiritual beliefs.
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">Renaissance (14th–17th Century)</div>
+              <div class="timeline-content">
+                <p>
+                  Artists like Leonardo da Vinci and Michelangelo brought
+                  realism and perspective to art, blending science and
+                  creativity.
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">Baroque (17th Century)</div>
+              <div class="timeline-content">
+                <p>
+                  Dramatic expression, grandeur, and vivid contrast defined this
+                  era. Famous artists include Caravaggio and Rembrandt.
+                </p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-date">Modern Art (19th–20th Century)</div>
+              <div class="timeline-content">
+                <p>
+                  Innovative styles emerged, from Impressionism to Cubism, led
+                  by artists such as Van Gogh, Picasso, and Matisse.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-container">
+        <div class="footer-col">
+          <h2>⚲ Visiora</h2>
+          <p>Art & History Museum</p>
+          <p>12 Nostrand Ave Brooklyn, NY 11205</p>
+          <p>+1 (800) 123 45 45</p>
+        </div>
+        <div class="footer-col">
+          <h3>Links</h3>
+          <p>Home</p>
+          <p>Exhibitions</p>
+          <p>Collections</p>
+          <p>Events</p>
+        </div>
+        <div class="footer-col">
+          <h3>Information</h3>
+          <p>About</p>
+          <p>Contact</p>
+          <p>Blog</p>
+          <p>Shop</p>
+        </div>
+        <div class="footer-col">
+          <h3>Social</h3>
+          <p>Twitter</p>
+          <p>Instagram</p>
+          <p>Facebook</p>
+        </div>
+      </div>
+    </footer>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
